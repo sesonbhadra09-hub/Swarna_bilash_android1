@@ -1,0 +1,8 @@
+{
+  "appId": "com.swarnabilas.jewellers",
+  "appName": "স্বর্ণ বিলাস জুয়েলার্স",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
