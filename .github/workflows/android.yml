@@ -26,6 +26,16 @@ jobs:
 
       - name: Install dependencies
         run: npm install
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build web assets
+        run: npm run build
+
+      - name: Add Android platform & sync web assets
+        run: |
+          npx cap add android
+          npx cap sync android
 
       - name: Add Android platform & sync web assets
         run: npx cap add android
